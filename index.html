@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhavika Aggarwal</title>
+<meta name="description" content="Bhavika Aggarwal: programme operations, PMO and CRM for AI safety and high-impact organisations. Based in France, open to remote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-professional: a CV you can scroll, calm and exact
+   IDEA a printed CV laid out as cards: photo and education left, skills and a timeline right
+   PICTURE the portrait in the hero, then the five-sources-to-one-CRM diagram from her Zurich work
+   COLOUR deep navy #14213d (LinkedIn banner) bands, warm off-white ground, white cards, amber as a small accent
+   TYPE DM Sans throughout, smaller display sizes
+   LAYOUT hero split greeting/portrait; CV two columns 5:7; phone stacks photo, nutshell, skills, timeline */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#0c1422);--ink:light-dark(#14213d,#eef1f7);--soft:light-dark(#5a6377,#a6b0c3);--card:light-dark(#ffffff,#132036);--sub:light-dark(#f2efe8,#182742);--line:light-dark(#e3dfd5,#24344f);--deep:#14213d;--amber:#e9a23b;--amber-ink:light-dark(#9a5f0a,#f2c271);--hot:light-dark(#14213d,#eef1f7);--pill:light-dark(#f7ecd8,#2b3550);--todo:#d10000}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Sans",system-ui,sans-serif;font-weight:700;letter-spacing:-.025em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(24px,2.6vw,30px);margin-bottom:20px}
+p{margin:0 0 14px}
+a{color:inherit;text-decoration-color:var(--hot);text-underline-offset:3px;text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(40px,5vw,80px);padding-inline:max(5vw,16px)}
+.todo,.ei span.todo,.role p.todo,.loc.todo,.rt h3.todo{color:var(--todo);font-weight:600}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding:12px max(5vw,16px)}
+nav .me{font:700 18px "DM Sans",system-ui,sans-serif;margin-right:auto;text-decoration:none;letter-spacing:.01em}
+nav a.l{font-size:15px;text-decoration:none;padding:8px 0;opacity:.85}
+nav a.l:hover{opacity:1;text-decoration:underline}
+.hero{background:var(--deep);color:#fff;padding-bottom:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero .txt{padding-bottom:clamp(40px,6vw,88px)}
+.hi{font:700 clamp(44px,6vw,84px)/1.2 "DM Sans","Mukta",system-ui,sans-serif;letter-spacing:-.04em;color:var(--amber);opacity:.9;margin-bottom:16px}
+.hi:lang(hi){letter-spacing:0}
+.hi{transition:opacity .45s ease,transform .45s ease;white-space:nowrap}
+.hi.out{opacity:0;transform:translateY(12px)}
+@media (prefers-reduced-motion:reduce){.hi{transition:none}.hi.out{transform:none}}
+.hero h1{font-size:clamp(26px,2.8vw,34px);font-weight:700;line-height:1.15}
+.hero .lede{font-size:clamp(16px,1.4vw,18px);color:#c9d1e3;margin-top:18px;max-width:52ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor}
+.btn.main{background:var(--amber);border-color:var(--amber);color:#14213d}
+.portrait{aspect-ratio:4/5;max-height:560px;width:100%;border-radius:22px 22px 0 0;background:linear-gradient(160deg,#23365e,#182a4b 60%,#14213d);display:grid;place-items:center;align-self:end;position:relative;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait .ini{font:700 clamp(72px,9vw,120px) "DM Sans",system-ui,sans-serif;color:#ffffff30}
+.portrait .todo{position:absolute;bottom:18px;left:18px;right:18px;background:#fff;padding:8px 12px;border-radius:8px;font-size:14px}
+.marq{background:#f9fafb;border-bottom:1px solid #eceef0;overflow:hidden;padding:44px 0}
+.track{display:flex;gap:96px;width:max-content;animation:slide 40s linear infinite;font:700 clamp(22px,2.4vw,28px) "DM Sans",system-ui,sans-serif;color:#1d1d1f;white-space:nowrap}
+.track{align-items:center}
+.lg{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;height:116px;flex:none}
+.lg small{font:600 14px "DM Sans",system-ui,sans-serif;color:#2b2b2b;letter-spacing:0;white-space:nowrap}
+.lg img{width:auto;max-width:240px;object-fit:contain}
+.lg img[src$="w2d2.png"]{filter:drop-shadow(0 0 1px #0007)}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto;padding-inline:max(5vw,16px)}.track .dup{display:none}html{scroll-behavior:auto}.flow{animation:none}}
+.cv{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:start}
+.col{display:grid;gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 1px 3px #0000000f}
+.ch{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.ch svg{width:22px;height:22px;flex:none;stroke:var(--ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ch h3{font-size:22px}
+.photo{position:relative;padding:14px 14px 0 0}
+.photo::before{content:"";position:absolute;inset:0 0 14px 14px;background:var(--amber);opacity:.35;border-radius:16px;transform:rotate(-2.5deg)}
+.photo .pic{position:relative;aspect-ratio:1;border-radius:16px;background:linear-gradient(160deg,#e9e9e9,#c9c9c9);display:grid;place-items:center;overflow:hidden}
+.photo .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.photo .pic span{font:700 72px "DM Sans",system-ui,sans-serif;color:#00000040}
+.edu{display:grid;gap:18px}
+.ei{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start}
+.flag{width:40px;height:40px;border-radius:50%;background:var(--sub);border:1px solid var(--line);display:grid;place-items:center;font:600 13px "DM Sans",sans-serif}
+.ei b{display:block;font-weight:600}
+.ei span{display:block;color:var(--soft);font-size:15px}
+.learn{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.learn li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 14px;background:var(--sub);border-radius:10px}
+.learn small{color:var(--soft);font-size:14px}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sg{border:1px solid var(--line);border-radius:12px;padding:16px 18px 8px;background:var(--card)}
+.sgh{display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:2px solid var(--ink);margin-bottom:4px}
+.sgh svg{width:20px;height:20px;flex:none;fill:none;stroke:var(--ink);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sg h4{margin:0;font:700 12.5px "DM Sans",sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--ink)}
+.sg ul{list-style:none;margin:0;padding:0}
+.sg li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:500}
+.sg li:last-child{border-bottom:0}
+.sg li em{font-style:normal;font-size:12.5px;font-weight:500;color:var(--soft);text-align:right;flex:none;max-width:48%}
+.pull p{font-size:18px;line-height:1.5;font-style:italic;margin:0 0 14px}
+.pull span{display:block;font-size:14px;color:var(--soft);margin-bottom:10px}
+.pull a{font-weight:600;font-size:15px}
+@media (min-width:861px){#leftcol{position:sticky}}
+.langs{display:flex;flex-wrap:wrap;gap:8px}
+.langs span{padding:8px 14px;border-radius:999px;background:var(--sub);border:1px solid var(--line);font-size:15px}
+.more{margin:18px 0 0 34px;font-weight:600;font-size:15px}
+.tl{position:relative;display:grid;gap:22px}
+.job{position:relative;padding-left:34px}
+.job::before{content:"";position:absolute;left:8px;top:22px;bottom:-22px;width:2px;background:var(--ink);opacity:.8}
+.job:last-child::before{display:none}
+.job::after{content:"";position:absolute;left:0;top:6px;width:18px;height:18px;border-radius:50%;background:var(--card);border:5px solid var(--ink)}
+.jc{background:var(--sub);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.org{font:600 17px "DM Sans",sans-serif;padding:12px 18px;border-bottom:1px solid var(--line)}
+.role{padding:14px 18px}
+.role+.role{border-top:1px dashed var(--line)}
+.rt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 12px;margin-bottom:8px}
+.rt h3{font-size:18px}
+.loc{font-style:italic;color:var(--soft);font-size:14px}
+.pill{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--pill);color:var(--amber-ink);white-space:nowrap}
+.role p{margin:0;color:var(--soft);font-size:15.5px}
+.role p+p{margin-top:6px}
+.testi{background:var(--card);border-block:1px solid var(--line)}
+.testi .wrap{max-width:860px;text-align:center}
+.kick{font-size:14px;font-weight:600;color:var(--amber-ink);margin-bottom:6px}
+.tq-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:8px}
+.tq-track::-webkit-scrollbar{display:none}
+.tq{flex:0 0 100%;scroll-snap-align:start;margin:0;padding:8px clamp(4px,3vw,40px);position:relative}
+.tq .qm{display:block;font:800 64px/0.9 Georgia,serif;color:var(--ink);opacity:.18;text-align:left;margin-bottom:4px}
+.tq blockquote{margin:0;position:relative;text-align:left;font-size:clamp(16px,1.7vw,18px);line-height:1.65;font-style:italic;color:var(--ink)}
+.tq blockquote p{max-width:none;margin:0 0 12px}
+.tq figcaption{display:flex;align-items:center;gap:14px;margin-top:18px;padding-top:18px;border-top:1px solid var(--line);text-align:left}
+.av{width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--card);display:grid;place-items:center;font:700 17px "DM Sans",sans-serif;flex:none}
+img.av{object-fit:cover;background:none}
+.tq figcaption b{display:block;font-size:16px}
+.tq figcaption span span{display:block;color:var(--soft);font-size:14.5px}
+.tq figcaption small{display:block;color:var(--soft);font-size:13px}
+.tq-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:22px}
+.tq-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.tq-btn:hover{border-color:var(--ink)}
+.tq-btn:disabled{opacity:.35;cursor:default}
+.tq-count{font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums;min-width:3.5em}
+.tq-src{margin:14px 0 0;font-size:14px}
+.funnel{background:var(--deep);color:#fff}
+.funnel .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px 48px;align-items:center}
+.funnel p{color:#cfcfcf}
+.fig{position:relative;min-height:340px;color:#fff}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font-family:"DM Sans",sans-serif;font-size:14px}
+.flow{stroke-dasharray:6 8;animation:run 1.6s linear infinite}
+@keyframes run{to{stroke-dashoffset:-28}}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.case{display:flex;flex-direction:column}
+.case .k{color:var(--soft);font-size:14px;margin-bottom:6px}
+.case h3{font-size:20px}
+.big{font:700 clamp(30px,3.2vw,38px)/1 "DM Sans",system-ui,sans-serif;color:var(--hot);margin:16px 0 4px;white-space:nowrap}
+.bigl{font-size:14px;color:var(--soft);margin-bottom:14px}
+.case ul{margin:0;padding-left:18px}
+.case li{margin-bottom:8px;font-size:15.5px}
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.tool .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--soft);margin-bottom:6px}
+.tool h3{font-size:20px;margin-bottom:8px}
+.tool p{font-size:15.5px;color:var(--soft)}
+.contact{background:var(--deep);color:#fff}
+.contact h2{font-size:clamp(26px,3.2vw,38px);margin-bottom:14px}
+.contact p{font-size:17px;max-width:60ch}
+.contact .btn.main{background:var(--amber);border-color:var(--amber);color:#14213d}
+.addr{font-size:17px;margin-top:18px;overflow-wrap:anywhere}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft)}
+@media (max-width:960px){.cases,.tools{grid-template-columns:minmax(0,1fr)}.funnel .wrap{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:860px){.cv{grid-template-columns:minmax(0,1fr)}.hero .wrap{grid-template-columns:minmax(0,1fr)}.portrait{max-width:420px;max-height:420px}.hero .txt{padding-bottom:8px}}
+@media (max-width:560px){.skills{grid-template-columns:minmax(0,1fr)}.card{padding:18px}.job{padding-left:28px}.role,.org{padding-inline:14px}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="#top">Bhavika Aggarwal</a>
+    <a class="l" href="#cv">About</a>
+    <a class="l" href="#testimonials">Recommendations</a>
+    <a class="l" href="#work">Work</a>
+    <a class="l" href="#tools">Tools</a>
+    <a class="l" href="https://www.linkedin.com/in/bhavika-aggarwal/">LinkedIn</a>
+    <a class="l" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="txt">
+      <div class="hi" id="hi" aria-hidden="true" lang="hi">नमस्ते</div>
+      <h1>I'm Bhavika. I run programme operations for AI safety and high‑impact organisations.</h1>
+      <p class="lede">I set up the processes, data and follow‑up that keep programmes on track. Based in France, open to remote, working in English, French and Hindi.</p>
+      <div class="cta">
+        <a class="btn main" href="mailto:bhavika.aggarwal997@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/bhavika-aggarwal/">LinkedIn</a>
+      </div>
+    </div>
+    <div class="portrait"><img src="people/bhavika.jpg" alt="Bhavika Aggarwal"></div>
+  </div>
+</header>
+
+<div class="marq" aria-label="Organisations">
+  <div class="track" id="track"></div>
+</div>
+
+<section class="band" id="cv" aria-labelledby="cvt">
+  <div class="wrap">
+    <h2 id="cvt">About me</h2>
+    <div class="cv">
+      <div class="col" id="leftcol">
+        <div class="photo"><div class="pic"><img src="people/bhavika-casual.jpg" alt="Bhavika Aggarwal"></div></div>
+        <div class="card">
+          <div class="ch"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c.9-3.8 3.9-6 7.5-6s6.6 2.2 7.5 6"/></svg><h3>In a nutshell</h3></div>
+          <p>I studied psychology, then project management, so when people don't use a process, I ask why before I change it. I worked in the project office of Amadeus's PCI DSS compliance programme and on a platform rollout at EY. Now I'm bringing the same approach to AI safety: building the CRM that follows each participant from first event to cohort at Zurich AI Safety, and working on communications and the PRISM fellow handbook at Women Who Do Data.</p>
+        </div>
+        <div class="card">
+          <div class="ch"><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5-9-5z"/><path d="M7 11.5V16c0 1.5 2.5 3 5 3s5-1.5 5-3v-4.5"/></svg><h3>Education</h3></div>
+          <div class="edu">
+            <div class="ei"><div class="flag">FR</div><div><b>MSc Project Management</b><span>INSEEC · work‑study with Amadeus</span><span>2024 – 2025</span></div></div>
+            <div class="ei"><div class="flag">IN</div><div><b>MA Organisational Psychology</b><span>Amity University</span><span>2019 – 2021</span></div></div>
+            <div class="ei"><div class="flag">IN</div><div><b>BA Psychology</b><span>University of Delhi</span><span>2016 – 2019</span></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ch"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><h3>AI safety learning</h3></div>
+          <ul class="learn">
+            <li>Future of AI <small>BlueDot Impact</small></li>
+            
+            <li>AI Risk Fundamentals <small>Lens Academy</small></li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="ch"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9s1.3-6.3 3.8-9z"/></svg><h3>Languages</h3></div>
+          <div class="langs"><span>English</span><span>French</span><span>Hindi</span></div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card">
+          <div class="ch"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M8.5 13l-1.5 8 5-3 5 3-1.5-8"/></svg><h3>Core skills</h3></div>
+          <div class="skills"><div class="sg"><div class="sgh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h11M9 12h11M9 19h11"/><path d="M4 5l1 1 2-2M4 12l1 1 2-2M4 19l1 1 2-2"/></svg><h4>Programme management</h4></div><ul><li><span>Programme coordination</span><em>Amadeus · W2D2</em></li><li><span>Risk register management</span><em>Amadeus</em></li><li><span>Steering committee follow-up</span><em>Amadeus</em></li><li><span>Knowledge management</span><em>Amadeus</em></li><li><span>RACI and governance design</span><em>INSEEC</em></li></ul></div><div class="sg"><div class="sgh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg><h4>Risk, compliance and policy</h4></div><ul><li><span>PCI DSS v4 compliance</span><em>Amadeus</em></li><li><span>Audit evidence management</span><em>Amadeus</em></li><li><span>Targeted risk analysis</span><em>Amadeus</em></li><li><span>Policy drafting</span><em>W2D2</em></li><li><span>Handbook review</span><em>W2D2</em></li></ul></div><div class="sg"><div class="sgh"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v6c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-6M4.5 11.5v6c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-6"/></svg><h4>CRM and data</h4></div><ul><li><span>Airtable CRM design</span><em>Zurich AI Safety</em></li><li><span>Data quality audits</span><em>Zurich AI Safety</em></li><li><span>Applicant funnel analysis</span><em>Zurich AI Safety</em></li><li><span>Event data (Luma)</span><em>Zurich AI Safety · W2D2</em></li></ul></div><div class="sg"><div class="sgh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9h8M8 12h5"/></svg><h4>Communications</h4></div><ul><li><span>Communications planning</span><em>W2D2</em></li><li><span>Launch content</span><em>W2D2</em></li><li><span>Event setup (Luma, Discord)</span><em>W2D2</em></li><li><span>Visual templates (Canva)</span><em>W2D2</em></li><li><span>Documentation (Coda)</span><em>W2D2</em></li></ul></div><div class="sg"><div class="sgh"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c.6-3 2.8-5 5.5-5s4.9 2 5.5 5"/><circle cx="17" cy="9" r="2.2"/><path d="M16 14c2.4.2 4 1.9 4.5 4.5"/></svg><h4>People and change</h4></div><ul><li><span>Training needs analysis</span><em>EY</em></li><li><span>Platform adoption</span><em>EY</em></li><li><span>Executive presentations</span><em>EY</em></li><li><span>Organisational psychology</span><em>MA, Amity</em></li></ul></div><div class="sg"><div class="sgh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg><h4>Building tools with AI</h4></div><ul><li><span>Web apps built with AI</span><em>Workout Timer · Life Log</em></li><li><span>Publishing on GitHub Pages</span><em>Personal projects</em></li><li><span>iPhone home-screen apps</span><em>Workout Timer</em></li><li><span>Testing and improving from real use</span><em>Workout Timer</em></li></ul></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ch"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg><h3>Experience</h3></div>
+          <div class="tl">
+            <div class="job"><div class="jc">
+              <div class="org">Zurich AI Safety</div>
+              <div class="role">
+                <div class="rt"><div><h3>Operations Volunteer, Community &amp; CRM</h3><span class="loc">Remote</span></div><span class="pill">Oct 2026 – Present</span></div>
+                <p>Joining participant and application data from 5 sources into one Airtable CRM.</p>
+                <p>Showed that about 25% of 49 course applicants couldn't attend in person.</p>
+              </div>
+            </div></div>
+            <div class="job"><div class="jc">
+              <div class="org">Women Who Do Data (W2D2)</div>
+              <div class="role">
+                <div class="rt"><div><h3>Communications &amp; Operations Volunteer</h3><span class="loc">Remote</span></div><span class="pill">Nov 2026 – Present</span></div>
+                <p>Leading communications for the launch of W2D2's monthly media discussion group, from the comms calendar to the launch posts.</p>
+                <p>Reworking the PRISM AI Safety Research Fellowship's handbook and drafting two new policies.</p>
+              </div>
+            </div></div>
+            <div class="job"><div class="jc">
+              <div class="org">Project Aware</div>
+              <div class="role">
+                <div class="rt"><div><h3>Fellow</h3></div><span class="pill">Nov 2026 – Present</span></div>
+                
+              </div>
+            </div></div>
+                        <div class="job"><div class="jc">
+              <div class="org">Amadeus</div>
+              <div class="role">
+                <div class="rt"><div><h3>PMO Apprentice, Corporate PCI DSS Programme</h3><span class="loc">Nice, FR</span></div><span class="pill">Sep 2024 – Aug 2025</span></div>
+                <p>Kept the 16‑risk register and gathered 50+ evidence items for supplier audits.</p>
+              </div>
+            </div></div>
+            <div class="job"><div class="jc">
+              <div class="org">EY · Forensic &amp; Integrity Services</div>
+              <div class="role">
+                <div class="rt"><div><h3>Project Specialist, Learning &amp; Development</h3><span class="loc">Gurugram, IN</span></div><span class="pill">Jun 2023 – Oct 2023</span></div>
+                <p>Took onboarding platform adoption from 27% to 68% across 15,000 staff.</p>
+              </div>
+              <div class="role">
+                <div class="rt"><div><h3>Project Specialist, Learning &amp; Development</h3><span class="loc">Gurugram, IN</span></div><span class="pill">Nov 2021 – Sep 2022</span></div>
+                <p>Ran a training needs analysis for the Executive Leadership Team; EY Kudos Award.</p>
+              </div>
+              
+            </div></div>
+          </div>
+          <p class="more"><a href="https://www.linkedin.com/in/bhavika-aggarwal/details/experience/">Full experience on LinkedIn &#8594;</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="band testi" id="testimonials" aria-labelledby="tst">
+  <div class="wrap">
+    <p class="kick">Recommendations</p>
+    <h2 id="tst">What others say</h2>
+    <div class="tq-track" id="tq-track"><figure class="tq"><span class="qm" aria-hidden="true">&#8220;</span><blockquote><p>Bhavika joined our InfoSec GRC team in September 2024 as an apprentice and has since distinguished herself through excellent project coordination capabilities. Her approach to preparation, execution and follow-up is marked by structure, foresight, and a composed style. Whether enhancing the PCI DSS knowledge center, orchestrating audit readiness activities, or aligning stakeholders across complex compliance deliveries, Bhavika consistently demonstrates a strong command of deliverables, risk anticipation, and cross-functional collaboration. Her professionalism, attention to quality, and outstanding interpersonal skills make her a trusted contributor. I wholeheartedly endorse Bhavika as a rising talent in project management and a valuable asset to any team.</p></blockquote><figcaption><img class="av" src="people/fabien-massol.jpg" alt="Fabien Massol"><span><b>Fabien Massol</b><span>Head of Corporate Information Security GRC, Amadeus</span><small>Managed Bhavika directly · June 2025</small></span></figcaption></figure><figure class="tq"><span class="qm" aria-hidden="true">&#8220;</span><blockquote><p>I had the pleasure of working with Bhavika during her time as a Project Management Coordinator and Knowledge Management Specialist. She consistently demonstrated a strong sense of ownership, adaptability, and a genuine eagerness to learn. Bhavika brought structure and clarity to complex projects, often navigating cross-functional teams with confidence and empathy.</p><p>Her background in business and project management, combined with her experience made her a valuable asset to our team. She approaches challenges with curiosity and professionalism, and her ability to manage stakeholders and drive progress is impressive for someone early in their career.</p><p>I’m confident Bhavika will continue to grow into an excellent Project Manager, and I look forward to seeing where her journey takes her.</p></blockquote><figcaption><img class="av" src="people/chang-courvalet.jpg" alt="Chang Courvalet"><span><b>Chang Courvalet</b><span>Project Portfolio Manager, Amadeus</span><small>Managed Bhavika directly · June 2025</small></span></figcaption></figure><figure class="tq"><span class="qm" aria-hidden="true">&#8220;</span><blockquote><p>Bhavika has been an integral part of team at EY India in the role of an L&amp;D associate, she was an asset to the team who demonstrated exceptional skills, commitment, and a positive attitude that have greatly contributed to the team’s success. Her dedication to work and seriousness in the projects has shown immense growth in the work.</p><p>Beyond her skill capabilities, Bhavika has proven to be an inspiring team player who fosters a collaborative culture, encourages open communication, and goes out of her way to support team members. She consistently displays a strong work ethic, professionalism, and a commitment to the organization’s values.</p></blockquote><figcaption><img class="av" src="people/neetu.jpg" alt="Neetu"><span><b>Neetu</b><span>L&amp;D Lead, EY India</span><small>Managed Bhavika directly · October 2024</small></span></figcaption></figure></div>
+    <div class="tq-nav">
+      <button type="button" class="tq-btn" id="tq-prev" aria-label="Previous recommendation">&#8592;</button>
+      <span class="tq-count" id="tq-count">1 / 3</span>
+      <button type="button" class="tq-btn" id="tq-next" aria-label="Next recommendation">&#8594;</button>
+    </div>
+    <p class="tq-src"><a href="https://www.linkedin.com/in/bhavika-aggarwal/details/recommendations/">Read them on LinkedIn</a></p>
+  </div>
+</section>
+
+<section class="band funnel" aria-labelledby="ft">
+  <div class="wrap">
+    <div>
+      <h2 id="ft">Scattered data, one place to work from</h2>
+      <p>Small programme teams often keep their people in several places: event sign-ups, application forms, surveys and course registrations. I bring that into one system, so the team can see who applied, who took part and who needs a follow-up.</p><p>At Zurich AI Safety, I'm joining five of these sources into a single CRM.</p>
+    </div>
+    <div class="fig" role="img" aria-label="Event sign-ups, application forms, surveys and course registrations joining into one shared CRM, which feeds programmes, events and follow-ups."><svg id="fs"></svg></div>
+  </div>
+</section>
+
+<section class="band" id="work" aria-labelledby="wt">
+  <div class="wrap">
+    <h2 id="wt">Selected work</h2>
+    <div class="cases">
+      <article class="card case">
+        <div class="k">Zurich AI Safety · since Oct 2026</div>
+        <h3>A CRM audit before the build</h3>
+        <div class="big">5 → 1</div>
+        <div class="bigl">data sources joined into one CRM</div>
+        <ul>
+          <li>Audited the existing databases first: found duplicate contact lists, test records mixed in with real ones, and 31 applications nobody had reviewed.</li>
+          <li>Moving participant lists from 20+ Luma events into Airtable.</li>
+        </ul>
+        
+      </article>
+      <article class="card case">
+        <div class="k">Amadeus · PCI DSS v4 programme</div>
+        <h3>Running the programme's PMO</h3>
+        <div class="big">50+</div>
+        <div class="bigl">evidence items gathered for supplier audits</div>
+        <ul>
+          <li>Kept the 16‑risk register and followed up steering committee actions.</li>
+          <li>Wrote the targeted risk analysis for Req. 12.3.1.</li>
+          <li>Regrouped a 100+ stakeholder knowledge base from 10 categories into 8 pillars.</li>
+        </ul>
+      </article>
+      <article class="card case">
+        <div class="k">EY · 2023</div>
+        <h3>Getting people to use a new platform</h3>
+        <div class="big">27% → 68%</div>
+        <div class="bigl">Navigator onboarding adoption, 15,000 EMEIA staff</div>
+        <ul>
+          <li>Earlier at EY (2021–22): a training needs analysis presented to the Executive Leadership Team, recognised with an EY Kudos Award.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="tools" aria-labelledby="tt" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="tt">Tools I built for myself</h2>
+    <div class="tools">
+      <div class="card tool"><span class="tag">Training</span><h3>Workout Timer</h3><p>The tool I use most, at the gym on my iPhone. It times working and rest for every set, exercise and session, and counts down rest with a sound when it ends. I paste my trainer's plan and it reads out the exercises, sets, reps and supersets. Every workout is saved to a history, and a short tutorial explains it in English, French and Hindi.</p><a href="https://bhavikaaggarwal90-dev.github.io/workout-timer/">Open Workout Timer</a></div>
+      <div class="card tool"><span class="tag">Time tracking</span><h3>Life Log</h3><p>Logs time against my own categories and flags "drift": time that goes without my choosing it. Daily totals roll up into 7, 14 and 30‑day insights, synced between phone and laptop.</p><a href="https://bhavikaaggarwal90-dev.github.io/lifelog/">Open Life Log</a></div>
+      <div class="card tool"><span class="tag">Nutrition</span><h3>Panel</h3><p>A calorie and macro tracker that installs as a phone app, scans barcodes through Open Food Facts and keeps a local list of Indian and French staple foods.</p></div>
+      <div class="card tool"><span class="tag">Job search</span><h3>ATS scorer</h3><p>Scores a CV against a job description and checks for AI‑sounding writing, with French and Indian ATS conventions handled separately.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact" aria-labelledby="ct">
+  <div class="wrap">
+    <h2 id="ct">Hiring for operations or programmes?</h2>
+    <p>I'm looking for operations and programme roles in AI safety and other high‑impact organisations. Email is the quickest way to reach me.</p>
+    <div class="cta">
+      <a class="btn main" href="mailto:bhavika.aggarwal997@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/bhavika-aggarwal/">LinkedIn</a>
+    </div>
+    <p class="addr">bhavika.aggarwal997@gmail.com · France · remote</p>
+  </div>
+</section>
+
+<footer><div class="wrap">© 2026 Bhavika Aggarwal</div></footer>
+
+<script>
+{
+  /* Sticky left column: it scrolls with the page until its last card reaches
+     the bottom of the screen, then stays put while Experience scrolls on. */
+  const lc = document.getElementById('leftcol');
+  const fit = () => { lc.style.top = Math.min(84, window.innerHeight - lc.offsetHeight - 16) + 'px'; };
+  const lro = new ResizeObserver(fit); lro.observe(lc);
+  window.addEventListener('resize', fit);
+  fit();
+}
+{
+  const tr = document.getElementById('tq-track'), prev = document.getElementById('tq-prev'), next = document.getElementById('tq-next'), cnt = document.getElementById('tq-count');
+  const n = tr.children.length; let i = 0;
+  const show = k => { i = Math.max(0, Math.min(n - 1, k)); tr.scrollTo({ left: i * tr.clientWidth, behavior: 'smooth' }); upd(); };
+  const upd = () => { cnt.textContent = (i + 1) + ' / ' + n; prev.disabled = i === 0; next.disabled = i === n - 1; };
+  prev.addEventListener('click', () => show(i - 1));
+  next.addEventListener('click', () => show(i + 1));
+  let t; tr.addEventListener('scroll', () => { clearTimeout(t); t = setTimeout(() => { const k = Math.round(tr.scrollLeft / Math.max(1, tr.clientWidth)); if (k !== i) { i = k; upd(); } }, 80); });
+  tr.tabIndex = 0;
+  tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') show(i + 1); if (e.key === 'ArrowLeft') show(i - 1); });
+  upd();
+}
+{
+  /* Logo strip. Put each logo file in a "logos" folder next to this page;
+     until a file exists, the organisation's name shows instead. */
+  const orgs = [
+    ['Zurich AI Safety','logos/zurich-ai-safety.png',70,1],
+    ['Women Who Do Data','logos/w2d2.png',52,1],
+    ['Project Aware','logos/project-aware.png',60,1],
+    ['Amadeus','logos/amadeus.png',34],
+    ['EY','logos/ey.png',70],
+    ['BlueDot Impact','logos/bluedot-impact.png',52,1],
+    ['INSEEC','logos/inseec.png',76],
+    ['University of Delhi','logos/university-of-delhi.png',86],
+    ['Amity University','logos/amity-university.png',86]
+  ];
+  const track = document.getElementById('track');
+  const item = (o, dup) => {
+    const el = document.createElement('span');
+    el.className = 'lg';
+    if (dup) el.classList.add('dup'), el.setAttribute('aria-hidden', 'true');
+    const img = new Image();
+    img.alt = o[0];
+    img.style.height = o[2] + 'px';
+    img.onerror = () => { img.remove(); const c = el.querySelector('small'); if (c) c.remove(); el.prepend(o[0]); };
+    img.src = o[1];
+    el.appendChild(img);
+    if (o[3]) { const c = document.createElement('small'); c.textContent = o[0]; el.appendChild(c); }
+    return el;
+  };
+  orgs.forEach(o => track.appendChild(item(o, false)));
+  orgs.forEach(o => track.appendChild(item(o, true)));
+}
+{
+  const hi = document.getElementById('hi');
+  const words = ['नमस्ते', 'Hello', 'Bonjour'];
+  let w = 0;
+  setInterval(() => {
+    hi.classList.add('out');
+    setTimeout(() => {
+      w = (w + 1) % words.length;
+      hi.textContent = words[w];
+      hi.lang = w === 0 ? 'hi' : (w === 2 ? 'fr' : 'en');
+      hi.classList.remove('out');
+    }, 450);
+  }, 2600);
+}
+{
+  const s = document.getElementById('fs');
+  const src = [['Event sign-ups','Events'],['Application forms','Applications'],['Surveys','Surveys'],['Course registrations','Courses']];
+  const out = ['Programmes','Events','Follow-ups'];
+  const draw = () => {
+    const W = s.clientWidth, H = s.clientHeight;
+    if (!W || !H) return;
+    const narrow = W < 520;
+    const bw = narrow ? Math.min(118, W * 0.34) : Math.min(200, W * 0.32);
+    const nw = narrow ? Math.min(118, W * 0.32) : Math.min(170, W * 0.26);
+    const ow = narrow ? 0 : Math.min(110, W * 0.17);
+    const bh = 40, pad = 10;
+    const gap = (H - pad * 2 - bh * src.length) / (src.length - 1);
+    const nx = narrow ? W - nw : W - ow - 36 - nw;
+    const nh = 88, ny = H / 2 - nh / 2;
+    let g = '';
+    src.forEach((t, i) => {
+      const y = pad + i * (bh + gap), cy = y + bh / 2;
+      const ty = ny + 18 + i * ((nh - 36) / (src.length - 1));
+      const mx = (bw + nx) / 2;
+      g += `<path class="flow" d="M${bw},${cy} C${mx},${cy} ${mx},${ty} ${nx},${ty}" fill="none" stroke="#e9a23b" stroke-opacity=".85" stroke-width="2"/>`;
+      g += `<rect x="1" y="${y}" width="${bw - 2}" height="${bh}" rx="10" fill="none" stroke="currentColor" stroke-opacity=".45"/>`;
+      g += `<text x="14" y="${cy + 5}" fill="currentColor">${narrow ? t[1] : t[0]}</text>`;
+    });
+    g += `<rect x="${nx}" y="${ny}" width="${nw}" height="${nh}" rx="14" fill="#e9a23b"/>`;
+    g += `<text x="${nx + 16}" y="${ny + 38}" fill="#14213d" font-weight="700" style="font-family:'DM Sans',sans-serif;font-size:17px">One shared</text>`;
+    g += `<text x="${nx + 16}" y="${ny + 60}" fill="#14213d">CRM</text>`;
+    if (!narrow) {
+      const ox = W - ow;
+      out.forEach((t, i) => {
+        const oy = H / 2 - 66 + i * 52;
+        g += `<path d="M${nx + nw},${H / 2} C${nx + nw + 20},${H / 2} ${ox - 20},${oy + 17} ${ox},${oy + 17}" fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="1.5"/>`;
+        g += `<text x="${ox + 8}" y="${oy + 22}" fill="currentColor">${t}</text>`;
+      });
+    }
+    s.innerHTML = g;
+  };
+  const ro = new ResizeObserver(draw);
+  ro.observe(s);
+}
+</script>
+</body>
+</html>
