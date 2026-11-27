@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bhavika Aggarwal</title>
-<meta name="description" content="Bhavika Aggarwal: programme operations, PMO and CRM for AI safety and high-impact organisations. Based in Nice, France, with the right to work in France. Open to remote roles.">
+<meta name="description" content="Bhavika Aggarwal: programme operations, PMO and CRM for AI safety and high-impact organisations. Based in France, with the right to work in France. Open to remote roles.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23e9a23b'%3EB%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bhavikaaggarwal90-dev.github.io/">
 <meta property="og:title" content="Bhavika Aggarwal · Programme operations">
-<meta property="og:description" content="Programme operations, PMO and CRM for AI safety and high-impact organisations. Based in Nice, France. Open to remote roles.">
+<meta property="og:description" content="Programme operations, PMO and CRM for AI safety and high-impact organisations. Based in France. Open to remote roles.">
 <meta property="og:image" content="https://bhavikaaggarwal90-dev.github.io/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -36,6 +36,7 @@ nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
 nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding:12px max(5vw,16px)}
 nav .me{font:700 18px "DM Sans",system-ui,sans-serif;margin-right:auto;text-decoration:none;letter-spacing:.01em}
 nav a.l{font-size:15px;text-decoration:none;padding:8px 0;opacity:.85}
+nav a.cvnav{opacity:1;color:var(--amber);font-weight:600}
 nav a.l:hover{opacity:1;text-decoration:underline}
 .hero{background:var(--deep);color:#fff;padding-bottom:0;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px 48px;align-items:end}
@@ -175,6 +176,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft)}
     <a class="l" href="#tools">Tools</a>
     <a class="l" href="https://www.linkedin.com/in/bhavika-aggarwal/">LinkedIn</a>
     <a class="l" href="#contact">Contact</a>
+    <a class="l cvnav" href="Bhavika-Aggarwal-CV.pdf" download>CV</a>
   </div>
 </nav>
 
@@ -183,11 +185,11 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft)}
     <div class="txt">
       <div class="hi" id="hi" aria-hidden="true" lang="hi">नमस्ते</div>
       <h1>I'm Bhavika. I run programme operations for AI safety and high‑impact organisations, building on PMO work at Amadeus and EY.</h1>
-      <p class="lede">I set up the processes, data and follow‑up that keep programmes on track. Based in Nice, France, with the right to work in France. Open to remote roles. I work in English, French and Hindi.</p>
+      <p class="lede">I set up the processes, data and follow‑up that keep programmes on track. Based in France, with the right to work in France. Open to remote roles. I work in English, French and Hindi.</p>
       <div class="cta">
         <a class="btn main" href="mailto:bhavika.aggarwal997@gmail.com">Email me</a>
         <a class="btn" href="https://www.linkedin.com/in/bhavika-aggarwal/">LinkedIn</a>
-        <a class="btn cvbtn" href="Bhavika-Aggarwal-CV.pdf" download hidden>Download CV (PDF)</a>
+        <a class="btn cvbtn" href="Bhavika-Aggarwal-CV.pdf" download>Download CV (PDF)</a>
       </div>
     </div>
     <div class="portrait"><img src="bhavika.jpg" alt="Bhavika Aggarwal"></div>
@@ -368,21 +370,15 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft)}
     <div class="cta">
       <a class="btn main" href="mailto:bhavika.aggarwal997@gmail.com">Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/bhavika-aggarwal/">LinkedIn</a>
-        <a class="btn cvbtn" href="Bhavika-Aggarwal-CV.pdf" download hidden>Download CV (PDF)</a>
+        <a class="btn cvbtn" href="Bhavika-Aggarwal-CV.pdf" download>Download CV (PDF)</a>
     </div>
-    <p class="addr">bhavika.aggarwal997@gmail.com · Nice, France · right to work in France · open to remote roles</p>
+    <p class="addr">bhavika.aggarwal997@gmail.com · France · right to work in France · open to remote roles</p>
   </div>
 </section>
 
 <footer><div class="wrap">© 2026 Bhavika Aggarwal</div></footer>
 
 <script>
-{
-  /* CV button: shows only when Bhavika-Aggarwal-CV.pdf is in the repository. */
-  fetch('Bhavika-Aggarwal-CV.pdf', { method: 'HEAD', cache: 'no-store' })
-    .then(r => { if (r.ok) document.querySelectorAll('.cvbtn').forEach(b => b.hidden = false); })
-    .catch(() => {});
-}
 {
   /* Sticky left column: it scrolls with the page until its last card reaches
      the bottom of the screen, then stays put while Experience scrolls on. */
